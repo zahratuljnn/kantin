@@ -56,3 +56,5 @@ input[type="text"] { width: 100%; padding: 8px; border: 1px solid #ccc; border-r
 label { display: block; margin-top: 8px; font-size: .9rem; }
 .error { color: #c0392b; font-size: .9rem; min-height: 1em; }
 .terima-kasih { text-align: center; color: #1f6f50; }
+.cek-mahasiswa { display:flex; align-items:center; gap:8px; margin:12px 0 4px; font-weight:600; }
+.cek-mahasiswa input { width:auto; margin:0; }
